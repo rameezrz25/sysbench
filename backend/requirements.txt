@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psutil
+py-cpuinfo
+gputil
+pydantic
+aiofiles
+python-multipart
+# For dev
+pytest
+httpx
